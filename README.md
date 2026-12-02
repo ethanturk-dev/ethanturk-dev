@@ -13,5 +13,4 @@ Im a First-year Computer Science student at the University of Liverpool
 
 ### My presence
 - Website: (https://ethanturk.me)
-- Location: Liverpool / North West UK
 - Linkedin: ([linkedin.com/in/ethan-turk](https://www.linkedin.com/in/ethan-turk-30aa2a417/))
