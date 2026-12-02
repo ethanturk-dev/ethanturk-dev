@@ -5,7 +5,7 @@ Im a First-year Computer Science student at the University of Liverpool
 ### What am i doing
  - Studying Year 1 CS (i mean its pretty time consuming)
  - In progress completing IBM AI Engineering certification
- - still using ethanturk.me to experiment and add useless features
+ - Using ethanturk.me to experiment
 
 ### Languages & Tools
 - Languages: HTML, CSS, JavaScript (I guess), VB and VB.NET
