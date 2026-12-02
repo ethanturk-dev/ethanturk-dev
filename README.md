@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hey
 
-<!--
-**ethanturk-dev/ethanturk-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Im a First-year Computer Science student at the University of Liverpool
 
-Here are some ideas to get you started:
+# What am i doing
+ - Studying Year 1 CS (i mean its pretty time consuming)
+ - In progress completing IBM AI Engineering certification
+ - still using ethanturk.me to experiment and add useless features
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# Languages & Tools
+- Languages: HTML, CSS, JavaScript (I guess), VB and VB.NET
+- Tools & Engines: Unity (I guess), Git, VS Code, Visual studio
+
+# My presence
+- Website: (https://ethanturk.me)
+- Location: Liverpool / North West UK
+- Linkedin: (linkedin.com/in/ethan-turk)
