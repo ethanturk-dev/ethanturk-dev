@@ -1,4 +1,4 @@
-### Hey
+### Whats up
 
 Im a First-year Computer Science student at the University of Liverpool
 
