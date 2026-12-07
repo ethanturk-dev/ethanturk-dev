@@ -1,6 +1,6 @@
-### Whats up
+### 
 
-Im a First-year Computer Science student at the University of Liverpool
+First-year Computer Science student at the University of Liverpool
 
 ### What am i doing
  - Studying Year 1 CS (i mean its pretty time consuming)
